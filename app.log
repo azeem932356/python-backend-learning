@@ -1,0 +1,5 @@
+DEBUG:root:This is a debug message
+INFO:root:Application started
+WARNING:root:something unexpected happend
+ERROR:root:Failed to retrive records
+CRITICAL:root:application cannot continue
